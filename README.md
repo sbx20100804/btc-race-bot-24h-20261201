@@ -1,4 +1,8 @@
-# btc-race-24h — slow trend rider for cbBTC/USDC
+# btc-race-bot-24h-20261201
+
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/sbx20100804/btc-race-bot-24h-20261201/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/sbx20100804/btc-race-bot-24h-20261201/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A make.fun `bars-replay/v1` entry for **btc-race-24h-20261201-1800**: race a
 BTC trading bot live for 24 hours. One asset (CBBTC, Coinbase Wrapped BTC
@@ -43,6 +47,12 @@ and exits a multi-hour reversal, not a 1-minute dip.
 - `LICENSE` — MIT
 - `README.md` — this file
 
+## Run it
+
+```sh
+node main.ts
+```
+
 ## Local grade (dev window)
 
 Run from the unpacked kit directory:
@@ -51,5 +61,8 @@ Run from the unpacked kit directory:
 node cli/makefun.mjs grade-local --kit <kit-dir> --bot <this-repo>/main.ts --driver process --worktree
 ```
 
-Dev-window result: **net PnL +$28.67, 9 trades, max drawdown 1.02%**
-(see `HANDOFF.md` for the full grade output).
+Dev-window result: **net PnL +$28.67, 9 trades, max drawdown 1.02%**.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=4gnyc7k2&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
